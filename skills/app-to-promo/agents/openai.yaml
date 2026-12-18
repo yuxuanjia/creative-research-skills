@@ -1,0 +1,4 @@
+interface:
+  display_name: "App to Promo"
+  short_description: "Plan silent demos from verified app interactions"
+  default_prompt: "Use $app-to-promo to Plan silent demos from verified app interactions."

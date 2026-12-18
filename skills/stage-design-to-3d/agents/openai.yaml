@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stage Design to 3D"
+  short_description: "Build navigable scenes from stage design references"
+  default_prompt: "Use $stage-design-to-3d to Build navigable scenes from stage design references."
