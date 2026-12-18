@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chart Data Audit"
+  short_description: "Check digitized curves for gaps and errors"
+  default_prompt: "Use $chart-data-audit to check this CSV and explain coverage and error."

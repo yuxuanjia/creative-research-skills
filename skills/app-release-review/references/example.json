@@ -1,0 +1,13 @@
+{
+  "app": {"version": "1.2", "build": "17"},
+  "extensions": [{"version": "1.2", "build": "16"}],
+  "locales": {
+    "zh-Hans": {
+      "name": "示例账本",
+      "description": "记录两次购买的差价",
+      "support": "https://example.org/support",
+      "privacy": "待补",
+      "claims": [{"text": "扫码后自动查询全网最低价", "evidence": ""}]
+    }
+  }
+}

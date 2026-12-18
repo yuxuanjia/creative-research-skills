@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Release Review"
+  short_description: "Review iOS release metadata and product claims"
+  default_prompt: "Use $app-release-review to check my release materials and identify gaps."
