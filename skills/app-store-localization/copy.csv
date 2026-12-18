@@ -1,0 +1,4 @@
+locale,field,source,target,limit
+en-US,subtitle,手动记录每次买价,Log what you paid,24
+ja-JP,subtitle,手动记录每次买价,購入価格を手入力,24
+en-US,caption,上次支付 {price},Last paid {price},24

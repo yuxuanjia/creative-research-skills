@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storyboard to Remotion"
+  short_description: "Convert shot durations into a Remotion preview"
+  default_prompt: "Use $storyboard-to-remotion to convert shot durations into a frame plan and a Remotion title-card preview."

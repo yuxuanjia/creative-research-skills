@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Figure Review"
+  short_description: "Check figures against captions and tables"
+  default_prompt: "Use $academic-figure-review to cross-check figures, captions and reported values against source tables."

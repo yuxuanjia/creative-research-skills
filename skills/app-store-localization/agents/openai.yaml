@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Store Localization"
+  short_description: "Localize store copy and verify placeholders"
+  default_prompt: "Use $app-store-localization to adapt store copy across locales and check placeholders and length budgets."

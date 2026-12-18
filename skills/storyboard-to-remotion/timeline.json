@@ -1,0 +1,21 @@
+{
+  "fps": 30,
+  "durationInFrames": 300,
+  "shots": [
+    {
+      "title": "Open the gate",
+      "start": 0,
+      "frames": 75
+    },
+    {
+      "title": "Cross the bridge",
+      "start": 75,
+      "frames": 120
+    },
+    {
+      "title": "Look back",
+      "start": 195,
+      "frames": 105
+    }
+  ]
+}

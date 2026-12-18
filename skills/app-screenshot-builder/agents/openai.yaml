@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Screenshot Builder"
+  short_description: "Frame app screenshots with a short headline"
+  default_prompt: "Use $app-screenshot-builder to compose a store graphic from an actual screen and a short headline."

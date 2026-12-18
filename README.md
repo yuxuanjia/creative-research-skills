@@ -1,52 +1,78 @@
 # Creative Research Skills
 
-Seven Codex skills from [HeyNancyLab](https://theatre.heynancylab.com/). Each folder includes instructions and a worked example.
+**13 个双语 Codex 技能 · 13 bilingual Codex skills**
+[HeyNancyLab](https://github.com/yuxuanjia) · [安装与使用 / Quick start](#quick-start) · [测试 / Tests](#tests)
 
-| Skill | Starting point | Deliverable |
+从一场戏的走位到一张图的证据，再到一次产品发布。点击技能名称，查看中英文步骤、输入要求和可复制的提示词。
+
+Choose a task below for a Chinese and English guide with inputs, example prompts and expected results.
+
+## 创意技术 · Creative technology
+
+| Skill | 中文 | English |
 |---|---|---|
-| [stage-design-to-3d](skills/stage-design-to-3d/SKILL.md) | 舞美参考图或文字描述 | 空间拆解、可交互场景与机位检查 |
-| [app-to-promo](skills/app-to-promo/SKILL.md) | 产品截图与操作顺序 | 可静音理解的分镜、时间轴与验收方案 |
-| [chart-data-audit](skills/chart-data-audit/SKILL.md) | 图表取数 CSV、可选的参考数据 | 缺失区间、覆盖率、误差 |
-| [app-release-review](skills/app-release-review/SKILL.md) | 版本信息、商店文案与功能证据 | 版本冲突、材料缺口、文案修订建议 |
-| [script-to-blocking](skills/script-to-blocking/SKILL.md) | 剧本、排练笔记 | 走位提示表与 SVG 舞台俯视图 |
-| [reviewer-response](skills/reviewer-response/SKILL.md) | 审稿意见、稿件修订记录 | 逐条回复与遗漏检查 |
-| [prd-to-test-cases](skills/prd-to-test-cases/SKILL.md) | 产品需求文档 | 验收用例与需求覆盖表 |
+| [`stage-design-to-3d`](skills/stage-design-to-3d/) | 舞美设计转三维场景 | Stage Design to 3D |
+| [`stage-lighting-designer`](skills/stage-lighting-designer/) | 舞台灯光设计 | Stage Lighting Designer |
+| [`script-to-blocking`](skills/script-to-blocking/) | 剧本转走位图 | Script to Blocking |
+| [`storyboard-to-remotion`](skills/storyboard-to-remotion/) | 分镜转程序化视频 | Storyboard to Remotion |
+| [`app-to-promo`](skills/app-to-promo/) | 应用宣传分镜 | App to Promo |
 
-### From a scene to three rehearsal cues
+## 学术科研 · Academic research
 
-<img src="skills/script-to-blocking/references/rehearsal.svg" width="360" alt="Visitor approaches and host steps aside"/>
+| Skill | 中文 | English |
+|---|---|---|
+| [`academic-figure-review`](skills/academic-figure-review/) | 论文图表审读 | Academic Figure Review |
+| [`chart-data-audit`](skills/chart-data-audit/) | 图表取数核验 | Chart Data Audit |
+| [`reviewer-response`](skills/reviewer-response/) | 审稿回复 | Reviewer Response |
+| [`research-reproducibility`](skills/research-reproducibility/) | 研究复现检查 | Research Reproducibility |
 
-Orange marks indicate a new position. Green marks indicate a hold. [Edit the scene CSV](skills/script-to-blocking/references/scene.csv) and regenerate with the command below.
+## 独立开发 · Indie development
+
+| Skill | 中文 | English |
+|---|---|---|
+| [`app-store-localization`](skills/app-store-localization/) | 商店文案本地化 | App Store Localization |
+| [`app-screenshot-builder`](skills/app-screenshot-builder/) | 商店截图制作 | App Screenshot Builder |
+| [`prd-to-test-cases`](skills/prd-to-test-cases/) | 需求转验收用例 | PRD to Test Cases |
+| [`app-release-review`](skills/app-release-review/) | 上架材料检查 | App Release Review |
+
+## Quick start
+
+将选中的技能文件夹完整复制到 Codex 技能目录。下面以剧本走位为例。已有同名技能时，请先比较两个版本。
+
+Copy the whole skill folder into your Codex skills directory. The example below installs one skill on macOS or Linux and leaves existing copies untouched.
 
 ```sh
-python3 skills/script-to-blocking/scripts/plot.py skills/script-to-blocking/references/scene.csv > rehearsal.svg
+git clone https://github.com/yuxuanjia/creative-research-skills.git
+cd creative-research-skills
+name=script-to-blocking
+dest="${CODEX_HOME:-$HOME/.codex}/skills"
+mkdir -p "$dest"
+test -e "$dest/$name" || cp -R "skills/$name" "$dest/$name"
 ```
 
-### Installation
+新建会话，用英文或中文输入下列任一提示词。
+Start a new session and try either prompt.
 
-Copy the desired folder from `skills/` to `~/.codex/skills/`. Start a new session and invoke it by name.
+```text
+$script-to-blocking 门响后访客走近，主人让路。按观众视角画三张走位图。
+$script-to-blocking A visitor approaches after a knock. The host steps aside. Draw three blocking diagrams.
+```
 
-- `$stage-design-to-3d 把月门、曲桥、亭子做成可行走的 Three.js 灰模，保留回望视角。`
-- `$app-to-promo 用这三张截图规划一条 15 秒竖版短片，说明两次购买如何比价。`
+### 示例 · From a scene to three cues
 
-Examples use fictional inputs. The skills run in the host agent and include no app source or user data.
+<img src="skills/script-to-blocking/references/rehearsal.svg" width="320" alt="A visitor approaches and the host steps aside"/>
 
-## Try the checks locally
+橙色代表新位置，绿色代表停留。[查看示例数据](skills/script-to-blocking/references/scene.csv)。
+Orange marks indicate a new position. Green marks indicate a hold.
 
-Five skills include Python 3.9+ scripts with no third-party dependencies.
+## Tests
+
+十个技能附带 Python 辅助脚本，仅使用标准库。其余三个通过工作指引完成。视频预览另需 Remotion 项目。
+Ten skills include Python 3.9+ helpers using only the standard library. Three use instructions alone. The video preview requires a Remotion project.
 
 ```sh
 python3 -B -m unittest discover -s tests -v
-python3 skills/app-release-review/scripts/review.py skills/app-release-review/references/example.json
 ```
 
-The second command intentionally reports three issues and exits 1. For a curve example, save the following as `sample.csv` and run `python3 skills/chart-data-audit/scripts/audit.py sample.csv`.
-
-```csv
-x,recovered_y
-0,2
-1,
-2,5
-```
-
-Expected result: two of three rows have data. Accuracy remains unknown without a reference.
+示例使用虚构信息。请在本地处理敏感素材。
+Examples use fictional data. Keep confidential inputs local.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stage Lighting Designer"
+  short_description: "Design lighting cues and check overlapping fades"
+  default_prompt: "Use $stage-lighting-designer to design lighting cues and flag overlapping fades within each group."

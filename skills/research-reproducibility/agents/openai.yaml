@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Reproducibility"
+  short_description: "Hash inputs and compare research runs"
+  default_prompt: "Use $research-reproducibility to record file hashes, the execution environment and differences between runs."
