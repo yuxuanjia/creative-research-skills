@@ -1,0 +1,4 @@
+case,requirement,given,action,expected,status
+T01,R1,同款1升商品上次49元,输入本次34元,显示少花15元,unrun
+T02,R1,同款1升商品上次49元,输入本次49元,差价为0元,unrun
+T03,R2,上次买1升,选择500毫升商品,不直接给出两次整件价格的节省金额,unrun

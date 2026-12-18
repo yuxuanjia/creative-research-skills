@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD to Test Cases"
+  short_description: "Map product requirements to acceptance tests"
+  default_prompt: "Use $prd-to-test-cases to map product requirements to acceptance tests."

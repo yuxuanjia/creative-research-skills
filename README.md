@@ -1,6 +1,6 @@
 # Creative Research Skills
 
-Four Codex skills from [HeyNancyLab](https://theatre.heynancylab.com/). Each folder includes instructions and a worked example.
+Seven Codex skills from [HeyNancyLab](https://theatre.heynancylab.com/). Each folder includes instructions and a worked example.
 
 | Skill | Starting point | Deliverable |
 |---|---|---|
@@ -8,6 +8,21 @@ Four Codex skills from [HeyNancyLab](https://theatre.heynancylab.com/). Each fol
 | [app-to-promo](skills/app-to-promo/SKILL.md) | 产品截图与操作顺序 | 可静音理解的分镜、时间轴与验收方案 |
 | [chart-data-audit](skills/chart-data-audit/SKILL.md) | 图表取数 CSV、可选的参考数据 | 缺失区间、覆盖率、误差 |
 | [app-release-review](skills/app-release-review/SKILL.md) | 版本信息、商店文案与功能证据 | 版本冲突、材料缺口、文案修订建议 |
+| [script-to-blocking](skills/script-to-blocking/SKILL.md) | 剧本、排练笔记 | 走位提示表与 SVG 舞台俯视图 |
+| [reviewer-response](skills/reviewer-response/SKILL.md) | 审稿意见、稿件修订记录 | 逐条回复与遗漏检查 |
+| [prd-to-test-cases](skills/prd-to-test-cases/SKILL.md) | 产品需求文档 | 验收用例与需求覆盖表 |
+
+### From a scene to three rehearsal cues
+
+<img src="skills/script-to-blocking/references/rehearsal.svg" width="360" alt="Visitor approaches and host steps aside"/>
+
+Orange marks indicate a new position. Green marks indicate a hold. [Edit the scene CSV](skills/script-to-blocking/references/scene.csv) and regenerate with the command below.
+
+```sh
+python3 skills/script-to-blocking/scripts/plot.py skills/script-to-blocking/references/scene.csv > rehearsal.svg
+```
+
+### Installation
 
 Copy the desired folder from `skills/` to `~/.codex/skills/`. Start a new session and invoke it by name.
 
@@ -18,7 +33,7 @@ Examples use fictional inputs. The skills run in the host agent and include no a
 
 ## Try the checks locally
 
-The two review skills include Python 3.9+ scripts with no third-party dependencies.
+Five skills include Python 3.9+ scripts with no third-party dependencies.
 
 ```sh
 python3 -B -m unittest discover -s tests -v

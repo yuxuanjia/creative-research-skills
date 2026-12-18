@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 855" font-family="sans-serif" font-size="13">
+<g transform="translate(0 0)"><rect width="480" height="285" fill="#faf7ef"/><text x="20" y="24">01 · 开场</text><rect x="40" y="54" width="400" height="180" stroke="#9cafa9" fill="#fff"/><text x="240" y="268" text-anchor="middle">AUDIENCE · 观众席</text>
+<circle cx="100.0" cy="99.0" r="6" fill="#b64527"/><text x="100.0" y="88.0" text-anchor="middle">访客</text>
+<circle cx="288.0" cy="162.0" r="6" fill="#b64527"/><text x="288.0" y="151.0" text-anchor="middle">主人</text>
+</g>
+<g transform="translate(0 285)"><rect width="480" height="285" fill="#faf7ef"/><text x="20" y="24">02 · 门响</text><rect x="40" y="54" width="400" height="180" stroke="#9cafa9" fill="#fff"/><text x="240" y="268" text-anchor="middle">AUDIENCE · 观众席</text>
+<path d="M100.0 99.0 L216.0 129.6" stroke="#c85232" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="216.0" cy="129.6" r="6" fill="#b64527"/><text x="216.0" y="118.6" text-anchor="middle">访客</text>
+<circle cx="288.0" cy="162.0" r="6" fill="#225952"/><text x="288.0" y="151.0" text-anchor="middle">主人</text>
+</g>
+<g transform="translate(0 570)"><rect width="480" height="285" fill="#faf7ef"/><text x="20" y="24">03 · 让路</text><rect x="40" y="54" width="400" height="180" stroke="#9cafa9" fill="#fff"/><text x="240" y="268" text-anchor="middle">AUDIENCE · 观众席</text>
+<path d="M288.0 162.0 L360.0 162.0" stroke="#c85232" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="216.0" cy="129.6" r="6" fill="#225952"/><text x="216.0" y="118.6" text-anchor="middle">访客</text>
+<circle cx="360.0" cy="162.0" r="6" fill="#b64527"/><text x="360.0" y="151.0" text-anchor="middle">主人</text>
+</g>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Script to Blocking"
+  short_description: "Map rehearsal cues to printable stage diagrams"
+  default_prompt: "Use $script-to-blocking to map rehearsal cues to printable stage diagrams."

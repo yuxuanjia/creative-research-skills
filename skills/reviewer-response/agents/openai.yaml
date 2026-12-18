@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reviewer Response"
+  short_description: "Draft replies and audit reviewer coverage"
+  default_prompt: "Use $reviewer-response to draft replies and audit reviewer coverage."
