@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Table Extractor"
+  short_description: "Extract ruled PDF tables with page and table identifiers"
+  default_prompt: "Use $pdf-table-extractor to extract ruled PDF tables with page and table identifiers."

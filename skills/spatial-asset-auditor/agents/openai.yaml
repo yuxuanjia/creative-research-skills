@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spatial Asset Auditor"
+  short_description: "Estimate texture budgets and flag duplicate asset content"
+  default_prompt: "Use $spatial-asset-auditor to estimate texture budgets and flag duplicate asset content."

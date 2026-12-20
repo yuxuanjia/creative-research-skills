@@ -11,6 +11,9 @@
 | [`script-to-blocking`](skills/script-to-blocking/) | Turn stage directions into a cue sheet and overhead diagrams. |
 | [`storyboard-to-remotion`](skills/storyboard-to-remotion/) | Convert shot durations into a Remotion timeline and title cards. |
 | [`app-to-promo`](skills/app-to-promo/) | Plan a silent product demo from app screenshots. |
+| [`stage-camera-director`](skills/stage-camera-director/) | Plan camera moves and measure travel speed between stage marks. |
+| [`theatre-cue-sheet`](skills/theatre-cue-sheet/) | Merge lighting, sound and scenery cues into a running order. |
+| [`spatial-asset-auditor`](skills/spatial-asset-auditor/) | Estimate texture budgets and flag duplicate asset content. |
 
 ## Academic research
 
@@ -20,6 +23,10 @@
 | [`chart-data-audit`](skills/chart-data-audit/) | Measure missing data and errors in digitized curves. |
 | [`reviewer-response`](skills/reviewer-response/) | Draft replies and flag unanswered reviewer comments. |
 | [`research-reproducibility`](skills/research-reproducibility/) | Record file hashes and compare research runs. |
+| [`survey-data-cleaner`](skills/survey-data-cleaner/) | Validate survey scales and reverse specified items. |
+| [`interview-coding`](skills/interview-coding/) | Redact listed identifiers and suggest qualitative codes. |
+| [`statistical-results-checker`](skills/statistical-results-checker/) | Check denominators, rounded percentages and interval bounds. |
+| [`pdf-table-extractor`](skills/pdf-table-extractor/) | Extract ruled PDF tables with page and table identifiers. |
 
 ## Indie development
 
@@ -29,6 +36,11 @@
 | [`app-screenshot-builder`](skills/app-screenshot-builder/) | Frame a screenshot with a headline in an SVG layout. |
 | [`prd-to-test-cases`](skills/prd-to-test-cases/) | Map requirements to acceptance tests and flag gaps. |
 | [`app-release-review`](skills/app-release-review/) | Check build versions, listing fields and evidence for product claims. |
+| [`ios-performance-audit`](skills/ios-performance-audit/) | Summarize frame times and count missed frame budgets. |
+| [`swiftui-accessibility-audit`](skills/swiftui-accessibility-audit/) | Flag SwiftUI controls for manual accessibility testing. |
+| [`app-privacy-auditor`](skills/app-privacy-auditor/) | Compare observed data flows with stated privacy practices. |
+| [`product-feedback-clustering`](skills/product-feedback-clustering/) | Group similar feedback with character bigram overlap. |
+| [`release-regression-planner`](skills/release-regression-planner/) | Map changed paths to regression tests and uncovered files. |
 
 ## Quick start
 
@@ -57,9 +69,10 @@ Orange marks indicate a new position. Green marks indicate a hold.
 
 ## Tests
 
-Ten skills include Python 3.9+ helpers using only the standard library. Three use instructions alone. The video preview requires a Remotion project.
+Of 25 skills, 21 use Python standard-library helpers, one requires pdfplumber and three use instructions alone. The video preview requires a Remotion project.
 
 ```sh
+python3 -m pip install pdfplumber
 python3 -B -m unittest discover -s tests -v
 ```
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS Performance Audit"
+  short_description: "Summarize frame times and count missed frame budgets"
+  default_prompt: "Use $ios-performance-audit to summarize frame times and count missed frame budgets."

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "LX1",
+    "department": "light",
+    "trigger": "Gate opens",
+    "go": 4,
+    "lead": 6,
+    "action": "STANDBY",
+    "second": -2
+  },
+  {
+    "id": "SC1",
+    "department": "scenery",
+    "trigger": "Gate opens",
+    "go": 4,
+    "lead": 1,
+    "action": "STANDBY",
+    "second": 3
+  },
+  {
+    "id": "LX1",
+    "department": "light",
+    "trigger": "Gate opens",
+    "go": 4,
+    "lead": 6,
+    "action": "GO",
+    "second": 4
+  },
+  {
+    "id": "SC1",
+    "department": "scenery",
+    "trigger": "Gate opens",
+    "go": 4,
+    "lead": 1,
+    "action": "GO",
+    "second": 4
+  }
+]

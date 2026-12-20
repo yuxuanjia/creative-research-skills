@@ -1,0 +1,7 @@
+{
+  "unique_mib": 16.0,
+  "over_budget": true,
+  "duplicates": [
+    "leaf-copy"
+  ]
+}

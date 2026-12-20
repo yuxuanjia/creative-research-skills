@@ -1,0 +1,18 @@
+{
+  "observed": [
+    [
+      "diagnostics",
+      "stability"
+    ],
+    [
+      "photos",
+      "local import"
+    ]
+  ],
+  "declared": [
+    [
+      "photos",
+      "local import"
+    ]
+  ]
+}

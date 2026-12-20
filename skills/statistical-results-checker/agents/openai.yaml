@@ -1,0 +1,4 @@
+interface:
+  display_name: "Statistical Results Checker"
+  short_description: "Check denominators, rounded percentages and interval bounds"
+  default_prompt: "Use $statistical-results-checker to check denominators, rounded percentages and interval bounds."

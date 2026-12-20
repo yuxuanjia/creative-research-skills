@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Regression Planner"
+  short_description: "Map changed paths to regression tests and uncovered files"
+  default_prompt: "Use $release-regression-planner to map changed paths to regression tests and uncovered files."

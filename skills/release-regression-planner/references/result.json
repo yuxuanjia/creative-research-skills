@@ -1,0 +1,10 @@
+{
+  "planned": [
+    "export",
+    "haptics",
+    "resume"
+  ],
+  "unmapped": [
+    "Help.md"
+  ]
+}

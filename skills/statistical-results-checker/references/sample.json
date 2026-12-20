@@ -1,0 +1,11 @@
+[
+  {
+    "id": "A",
+    "count": 5,
+    "total": 8,
+    "percent": 62.4,
+    "decimals": 1,
+    "lower": 0.7,
+    "upper": 0.5
+  }
+]

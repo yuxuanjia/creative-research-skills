@@ -1,0 +1,17 @@
+{
+  "budget_mib": 8,
+  "textures": [
+    {
+      "name": "leaf",
+      "digest": "abc",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "leaf-copy",
+      "digest": "abc",
+      "width": 2048,
+      "height": 2048
+    }
+  ]
+}

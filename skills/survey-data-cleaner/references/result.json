@@ -1,0 +1,22 @@
+[
+  {
+    "id": "A",
+    "values": {
+      "Q1": null,
+      "Q2": 4
+    },
+    "flags": [
+      "Q1 invalid"
+    ]
+  },
+  {
+    "id": "B",
+    "values": {
+      "Q1": 3,
+      "Q2": null
+    },
+    "flags": [
+      "Q2 missing"
+    ]
+  }
+]

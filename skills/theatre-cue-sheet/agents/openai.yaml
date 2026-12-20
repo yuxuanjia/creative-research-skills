@@ -1,0 +1,4 @@
+interface:
+  display_name: "Theatre Cue Sheet"
+  short_description: "Merge lighting, sound and scenery cues into a running order"
+  default_prompt: "Use $theatre-cue-sheet to merge lighting, sound and scenery cues into a running order."

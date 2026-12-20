@@ -1,0 +1,3 @@
+{
+  "source": "Button { save() } label: { Image(systemName: \"tray\") }\nText(\"Save\").font(.system(size: 12))"
+}

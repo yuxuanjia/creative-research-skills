@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stage Camera Director"
+  short_description: "Plan camera moves and measure travel speed between stage marks"
+  default_prompt: "Use $stage-camera-director to plan camera moves and measure travel speed between stage marks."

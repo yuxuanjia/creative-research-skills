@@ -1,0 +1,18 @@
+{
+  "redact": [
+    "Alex"
+  ],
+  "codes": {
+    "coordination": [
+      "cue",
+      "timing"
+    ],
+    "visibility": [
+      "see"
+    ]
+  },
+  "excerpts": [
+    "Alex missed a cue.",
+    "I could see the gate."
+  ]
+}

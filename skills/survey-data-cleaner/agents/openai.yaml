@@ -1,0 +1,4 @@
+interface:
+  display_name: "Survey Data Cleaner"
+  short_description: "Validate survey scales and reverse specified items"
+  default_prompt: "Use $survey-data-cleaner to validate survey scales and reverse specified items."

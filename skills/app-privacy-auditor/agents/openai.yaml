@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Privacy Auditor"
+  short_description: "Compare observed data flows with stated privacy practices"
+  default_prompt: "Use $app-privacy-auditor to compare observed data flows with stated privacy practices."

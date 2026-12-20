@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Feedback Clustering"
+  short_description: "Group similar feedback with character bigram overlap"
+  default_prompt: "Use $product-feedback-clustering to group similar feedback with character bigram overlap."

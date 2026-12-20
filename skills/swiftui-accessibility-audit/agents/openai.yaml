@@ -1,0 +1,4 @@
+interface:
+  display_name: "SwiftUI Accessibility Audit"
+  short_description: "Flag SwiftUI controls for manual accessibility testing"
+  default_prompt: "Use $swiftui-accessibility-audit to flag SwiftUI controls for manual accessibility testing."

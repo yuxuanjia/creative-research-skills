@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "excerpt": "[redacted] missed a cue.",
+    "candidates": [
+      "coordination"
+    ]
+  },
+  {
+    "id": 2,
+    "excerpt": "I could see the gate.",
+    "candidates": [
+      "visibility"
+    ]
+  }
+]

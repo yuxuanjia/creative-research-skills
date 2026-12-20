@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interview Coding"
+  short_description: "Redact listed identifiers and suggest qualitative codes"
+  default_prompt: "Use $interview-coding to redact listed identifiers and suggest qualitative codes."

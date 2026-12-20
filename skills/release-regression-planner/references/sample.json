@@ -1,0 +1,17 @@
+{
+  "paths": [
+    "Watch/Run.swift",
+    "Shared/Export.swift",
+    "Help.md"
+  ],
+  "rules": {
+    "Watch/*": [
+      "resume",
+      "haptics"
+    ],
+    "Shared/*": [
+      "export",
+      "resume"
+    ]
+  }
+}
